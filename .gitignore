@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Model weights (large binary files — downloaded automatically on first run)
+*.onnx
+*.pt
+*.pth
+
+# Pipeline output files
+output/
+*.ply
+*.obj
+depth_map.png
+output_mesh.*
+output_pointcloud.*
+
+# MiDaS torch.hub cache (if accidentally copied here)
+hub/
+
+# OS
+.DS_Store
+Thumbs.db
